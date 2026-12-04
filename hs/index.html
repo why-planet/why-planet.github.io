@@ -32,7 +32,18 @@
 </head>
 <body>
 <main>
-  <img class="icon" src="../assets/hometown/icon-256.png" srcset="../assets/hometown/icon-256.png 1x, ../assets/hometown/icon-512.png 2x" alt="">
+  <img id="icon" class="icon" src="../assets/hometown/icon-xmas-256.png" srcset="../assets/hometown/icon-xmas-256.png 1x, ../assets/hometown/icon-xmas-512.png 2x" alt="">
+  <script>
+  // Same dates as the game's December look (SeasonLook.InDates: Nov 26 - Jan 15) and the stores' Christmas icon (red knitted scarf).
+  // Outside them the page shows the year-round icon. Runs before first paint, so there is no swap flash.
+  (function () {
+    var d = new Date(), m = d.getMonth() + 1, day = d.getDate();
+    if ((m === 11 && day >= 26) || m === 12 || (m === 1 && day <= 15)) return;
+    var i = document.getElementById("icon");
+    i.srcset = "../assets/hometown/icon-256.png 1x, ../assets/hometown/icon-512.png 2x";
+    i.src = "../assets/hometown/icon-256.png";
+  })();
+  </script>
   <h1 id="name">Hometown Smash</h1>
   <p id="msg">Choose your store.</p>
   <div class="btns">
