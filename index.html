@@ -264,14 +264,26 @@ footer a.privacy { color: var(--ink); font-weight: 700; }
     <div class="section-label">Games</div>
     <div class="games">
 
-      <!-- ===== Hometown Smash (2026-11-08: Google Play 출시 · 144개국 / App Store 출시 전) — 맨 위 카드(2026-11-29) ===== -->
+      <!-- ===== Hometown Smash (2026-11-08: Google Play 출시 · 2026-12-04: App Store 출시) — 맨 위 카드(2026-11-29) ===== -->
       <article class="game-card" id="hometown-smash">
         <div class="game-body">
           <div class="game-head">
             <picture>
-              <source srcset="assets/hometown/icon-256.webp 1x, assets/hometown/icon-512.webp 2x" type="image/webp">
-              <img class="game-icon" src="assets/hometown/icon-256.png" alt="홈타운 스매시 앱 아이콘 — 강아지 비스킷과 야구공이 골동품을 깨는 장면" width="104" height="104">
+              <source id="ht-icon-src" srcset="assets/hometown/icon-xmas104-256.webp 1x, assets/hometown/icon-xmas104-512.webp 2x" type="image/webp">
+              <img id="ht-icon" class="game-icon" src="hs/icon-xmas104-256.png" alt="홈타운 스매시 앱 아이콘 — 빨간 목도리를 두른 패티 할머니와 강아지" width="104" height="104">
             </picture>
+            <script>
+            // 1.0.4 app icon (Grandma and the dog in red scarves, D132) on the same dates as /hs/ and the game's December look
+            // (SeasonLook.InDates: Nov 26 - Jan 15); outside them the year-round icon. Runs before first paint (no swap flash).
+            (function () {
+              var d = new Date(), m = d.getMonth() + 1, day = d.getDate();
+              if ((m === 11 && day >= 26) || m === 12 || (m === 1 && day <= 15)) return;
+              document.getElementById("ht-icon-src").srcset = "assets/hometown/icon-256.webp 1x, assets/hometown/icon-512.webp 2x";
+              var i = document.getElementById("ht-icon");
+              i.src = "assets/hometown/icon-256.png";
+              i.alt = "홈타운 스매시 앱 아이콘 — 강아지와 야구공이 골동품을 깨는 장면";
+            })();
+            </script>
             <div>
               <h2>홈타운 스매시<small>Hometown Smash</small></h2>
               <p class="game-tagline">톡 누르면 와르르! 할머니 창고 정리 물리 게임 <span>· Tap. Smash. Topple!</span></p>
@@ -409,10 +421,10 @@ const STORE_URLS = {
   ios: "",                                                                          // App Store 공개 날 → "https://apps.apple.com/app/id6761355306" (App ID 6761355306)
   android: "https://play.google.com/store/apps/details?id=com.whyplanet.skybounce"  // Google Play
 };
-// Hometown Smash — 2026-11-08 Google Play 출시(144개국) · App Store 1.0.1 심사 중 → 공개되는 날 ios "https://apps.apple.com/app/id6817217849"
+// Hometown Smash — 2026-11-08 Google Play 출시(144개국) · 2026-12-04 App Store 출시(같은 링크를 /hs/도 씀, hs/hs.js iosUrl)
 // (Play 링크의 referrer = 사이트에서 온 설치를 광고 설치와 구분하는 표시)
 const HOMETOWN_STORE_URLS = {
-  ios: "",
+  ios: "https://apps.apple.com/app/apple-store/id6817217849",
   android: "https://play.google.com/store/apps/details?id=com.whyplanet.hometownsmash&referrer=utm_source%3Dwhyplanet%26utm_medium%3Dwebsite%26utm_campaign%3Dhome"
 };
 // ============================================================
