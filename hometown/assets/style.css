@@ -1,6 +1,6 @@
-@font-face { font-family: Fredoka; src: url(fonts/fredoka.woff2?v=6399923970) format("woff2"); font-weight: 400 700; font-display: swap; }
-@font-face { font-family: "HS KO"; src: url(fonts/hs-ko-head.woff2?v=cc43bebca8) format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+1100-11FF, U+3000-303F, U+3130-318F, U+AC00-D7AF; }
-@font-face { font-family: Gaegu; src: url(fonts/gaegu.woff2?v=d51a910f2d) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: Fredoka; src: url(fonts/fredoka.woff2?v=4622733e30) format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "HS KO"; src: url(fonts/hs-ko-head.woff2?v=5eef704bdb) format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+1100-11FF, U+3000-303F, U+3130-318F, U+AC00-D7AF; }
+@font-face { font-family: Gaegu; src: url(fonts/gaegu.woff2?v=5baa16e423) format("woff2"); font-weight: 700; font-display: swap; }
 :root { --plum: #3B2E4F; --deep: #2A1D3A; --ember: #F4BE7E; --cream: #FFF3DC; --tomato: #B3262A; --honey: #C9780E; --pine: #24583B; --grape: #55307A; --walnut: #5A3320; --ink: #3A1D10;
   --body: Fredoka, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; --head: Fredoka, "HS KO", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; --hand: Gaegu, "Comic Sans MS", cursive; --side: clamp(20px, 5vw, 64px); }
 * { box-sizing: border-box; }
