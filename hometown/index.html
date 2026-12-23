@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hometown Smash: tidy up Grandma’s store with a toy cannon</title>
+<meta name="description" content="Fire Grandpa’s toy cannon, clear the tables and find 50 keepsakes in Grandma Patty’s store. On iPhone and Android.">
+<meta name="theme-color" content="#3B2E4F">
+<script>
+// Korean browsers get the Korean page unless the visitor picked English; ?src= and the #part stay
+(function () { try { var q = new URLSearchParams(location.search), s = localStorage; if (q.get("lang") === "en") s.setItem("hs-lang", "en");
+  var w = s.getItem("hs-lang"), n = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+  if (w !== "en" && (w === "ko" || /^ko/i.test(n))) location.replace("/hometown/ko/" + location.search + location.hash); } catch (e) {} })();
+</script>
+<link rel="canonical" href="https://whyplanet.net/hometown/">
+<link rel="alternate" hreflang="en" href="https://whyplanet.net/hometown/">
+<link rel="alternate" hreflang="ko" href="https://whyplanet.net/hometown/ko/">
+<link rel="alternate" hreflang="x-default" href="https://whyplanet.net/hometown/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WhyPlanet">
+<meta property="og:url" content="https://whyplanet.net/hometown/">
+<meta property="og:title" content="Hometown Smash: tidy up Grandma’s store with a toy cannon">
+<meta property="og:description" content="Fire Grandpa’s toy cannon, clear the tables and find 50 keepsakes in Grandma Patty’s store. On iPhone and Android.">
+<meta property="og:image" content="https://whyplanet.net/hs/og-xmas-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/hometown/assets/favicon.svg?v=1169ffbf44" type="image/svg+xml">
+<link rel="preload" href="/hometown/assets/fonts/fredoka.woff2?v=6399923970" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/hometown/assets/style.css?v=244b994763">
+<script src="/hometown/assets/app.js?v=c332fd1462" defer></script>
+</head>
+<body>
+<a class="skip" href="#clear">Skip to the page</a>
+<header class="street">
+  <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <nav><a class="lang" href="/hometown/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></nav>
+  <div class="hero">
+    <div class="words">
+      <img class="logo" src="/hometown/assets/logo.webp?v=8b667d5786" width="720" height="331" alt="Hometown Smash">
+      <h1>Tidy up Grandma’s store with Grandpa’s toy cannon</h1>
+      <p class="buy top"><a class="get" data-store="hero" href="https://whyplanet.net/hs/?src=landing&amp;utm_medium=site&amp;utm_campaign=hs_landing&amp;utm_content=hero">Get the game</a><span>iPhone and Android</span></p>
+    </div>
+    <div class="stall" id="stall">
+      <svg class="awning" viewBox="0 0 480 68" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M40 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M80 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M120 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M160 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M200 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M240 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M280 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M320 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M360 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M400 0h40v50a20 17 0 0 1-40 0z" fill="#B3262A"/><path d="M440 0h40v50a20 17 0 0 1-40 0z" fill="#FFF3DC"/><path d="M0 0h480v9H0z" fill="#2A1D3A" opacity=".22"/></svg>
+      <div class="table">
+        <a class="start" href="/hometown/play/?v=9120bb1fa4&amp;lang=en" data-play="/hometown/play/?v=9120bb1fa4" aria-label="Start the playable: tap the stack to fire the first ball"><img src="/hometown/assets/stack.webp?v=1c88425f0e" width="936" height="1248" alt="" fetchpriority="high"><span class="tap"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M13 27V7.5a4 4 0 0 1 8 0V20l10.6 2.3a5 5 0 0 1 3.9 5.4l-1 8.6A9 9 0 0 1 25.600 44H19a8 8 0 0 1-6.300-3.100L4.400 30.200a3.500 3.500 0 0 1 5.200-4.700z"/></svg><b>Tap the stack</b></span></a>
+        <p class="wait" role="status" hidden>Setting the table</p>
+      </div>
+      <div class="counter" aria-hidden="true"></div>
+    </div>
+    <div class="keepers">
+      <img class="grandma" src="/hometown/assets/grandma.webp?v=9437bd7d54" width="420" height="839" alt="Grandma Patty waving in a red scarf">
+      <p class="say">Come on in! The shop's open.</p>
+      <img class="dog" src="/hometown/assets/dog.webp?v=9dfab82955" width="360" height="525" alt="Grandma’s dog in a red and white scarf">
+    </div>
+    <p class="buy under"><a class="get" data-store="hero" href="https://whyplanet.net/hs/?src=landing&amp;utm_medium=site&amp;utm_campaign=hs_landing&amp;utm_content=hero">Get the game</a><span>iPhone and Android</span></p>
+  </div>
+</header>
+<main>
+  <section class="inside" aria-labelledby="clear">
+    <div class="label tomato"><h2 id="clear">Clear the table</h2></div>
+    <div class="wrap">
+      <p class="lead">500 levels of jars, cans, crates and parcels, each stacked its own way. Break it or knock it off. Both count.</p>
+      <div class="clips">
+        <figure class="clip"><p class="note">Careful with the honey</p>
+        <div class="screen"><video data-loop muted playsinline preload="none" poster="/hometown/assets/honey.webp?v=ea51cd99fe" data-src="/hometown/assets/honey.mp4?v=351d798014" width="648" height="1152" aria-label="Balls smash a tall stack of honey pots, milk bottles and cans until the table is empty"></video>
+          <div class="tools"><button type="button" class="tool" data-act="pause" aria-label="Pause" data-a="Pause" data-b="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M8 5.5v13M16 5.5v13"/><path class="off" d="M8 5.5v13l10.5-6.5z"/></svg></button><button type="button" class="tool off" data-act="sound" aria-label="Turn sound on" data-a="Turn sound off" data-b="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.4a8 8 0 0 1 0 11.2"/><path class="off" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button></div></div>
+        <figcaption>Level 401. The last ball did it.</figcaption></figure>
+        <figure class="clip"><p class="note">Who packed the firecrackers?</p>
+        <div class="screen"><video data-loop muted playsinline preload="none" poster="/hometown/assets/firecrackers.webp?v=6e90ca48bf" data-src="/hometown/assets/firecrackers.mp4?v=b2b077e7e9" width="648" height="1152" aria-label="A stack of parcels and cans with firecracker bundles inside bursts apart and leaves an empty table"></video>
+          <div class="tools"><button type="button" class="tool" data-act="pause" aria-label="Pause" data-a="Pause" data-b="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M8 5.5v13M16 5.5v13"/><path class="off" d="M8 5.5v13l10.5-6.5z"/></svg></button><button type="button" class="tool off" data-act="sound" aria-label="Turn sound on" data-a="Turn sound off" data-b="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.4a8 8 0 0 1 0 11.2"/><path class="off" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button></div></div>
+        <figcaption>Level 31. One bundle sets off the next.</figcaption></figure>
+      </div>
+      <p class="small">Real gameplay.</p>
+    </div>
+  </section>
+  <section class="front" aria-labelledby="xmas">
+    <div class="label pine"><h2 id="xmas">Dressed for Christmas</h2></div>
+    <div class="scene">
+      <img class="shop" src="/hometown/assets/store.webp?v=9b42d0a423" width="1080" height="1350" alt="Patty’s General Store at dusk with a Christmas tree, garlands and snow on the awning" loading="lazy">
+      <div class="beside">
+        <p class="lead">Lights in the window, snow on the awning, and a kitten that claps when you clear the table.</p>
+        <button type="button" class="cat" data-again="Clap again"><video data-once muted playsinline preload="none" poster="/hometown/assets/kitten.webp?v=13776af1a3" data-src="/hometown/assets/kitten.mp4?v=8522d04462" width="600" height="600" aria-label="A tabby kitten in a red collar sits up and claps its front paws"></video><span>Clap again</span></button>
+      </div>
+    </div>
+  </section>
+  <section class="shelves" aria-labelledby="keep">
+    <div class="label honey"><h2 id="keep">50 keepsakes on the shelf</h2></div>
+    <div class="wrap">
+      <p class="lead">Now and then a cleared table turns up something Grandma kept. Tap one and she’ll tell you about it.</p>
+      <div class="cabinet">
+      <div class="shelf" role="tablist" aria-label="50 keepsakes on the shelf">
+        <button type="button" role="tab" id="t-photo-booth-strip" aria-controls="p-photo-booth-strip" aria-selected="true"><img src="/hometown/assets/keepsake-photo-booth-strip.webp?v=3a500d7969" width="400" height="400" alt="" loading="lazy"><span>Photo Strip</span></button>
+        <button type="button" role="tab" id="t-red-umbrella" aria-controls="p-red-umbrella" aria-selected="false" tabindex="-1"><img src="/hometown/assets/keepsake-red-umbrella.webp?v=0a51032e05" width="400" height="400" alt="" loading="lazy"><span>Red Umbrella</span></button>
+        <button type="button" role="tab" id="t-honey-pot" aria-controls="p-honey-pot" aria-selected="false" tabindex="-1"><img src="/hometown/assets/keepsake-honey-pot.webp?v=8f66be4c2d" width="400" height="400" alt="" loading="lazy"><span>Honey Pot</span></button>
+        <button type="button" role="tab" id="t-glass-ornament" aria-controls="p-glass-ornament" aria-selected="false" tabindex="-1"><img src="/hometown/assets/keepsake-glass-ornament.webp?v=18ef678117" width="400" height="400" alt="" loading="lazy"><span>Glass Ornament</span></button>
+      </div>
+      <div class="stories">
+        <div role="tabpanel" id="p-photo-booth-strip" aria-labelledby="t-photo-booth-strip" class="story"><h3>Photo Strip</h3><p>Your grandpa and I squeezed into a tiny booth for these. He sneezed in the third one, and it's still my favorite picture of us.</p></div>
+        <div role="tabpanel" id="p-red-umbrella" aria-labelledby="t-red-umbrella" class="story" hidden><h3>Red Umbrella</h3><p>The day it poured, your grandpa offered to share his umbrella. At my door I was bone dry, and one whole side of him was soaked.</p></div>
+        <div role="tabpanel" id="p-honey-pot" aria-labelledby="t-honey-pot" class="story" hidden><h3>Honey Pot</h3><p>Honey from your grandpa's very first beehive. He got stung three times for it, and it tasted all the sweeter.</p></div>
+        <div role="tabpanel" id="p-glass-ornament" aria-labelledby="t-glass-ornament" class="story" hidden><h3>Glass Ornament</h3><p>My mother hung this on her tree, and I've hung it on mine every year since. Thin as an eggshell, and it always goes up first.</p></div>
+      </div>
+      </div>
+      <p class="buy mid"><a class="get" data-store="middle" href="https://whyplanet.net/hs/?src=landing&amp;utm_medium=site&amp;utm_campaign=hs_landing&amp;utm_content=middle">Get the game</a><span>iPhone and Android</span></p>
+    </div>
+  </section>
+  <section class="films" aria-labelledby="films">
+    <div class="label grape"><h2 id="films">Short films</h2></div>
+    <div class="wrap">
+      <p class="lead">Tap one to watch it here.</p>
+      <ul class="reel n3">
+        <li><a class="film" href="https://www.youtube.com/shorts/gOSiEsrP7bU" data-yt="gOSiEsrP7bU" aria-label="Play video: Clear a level, the kitten claps"><img src="/hometown/assets/film-kitten-en.webp?v=5709e406f5" width="540" height="960" alt="" loading="lazy"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13L19 12z"/></svg></i></a><h3>Clear a level, the kitten claps</h3><p>The game in 14 seconds</p></li>
+        <li><a class="film" href="https://www.youtube.com/shorts/3ZztTjsviwA" data-yt="3ZztTjsviwA" aria-label="Play video: He sneezed. She kept it."><img src="/hometown/assets/film-photo.webp?v=9661231228" width="540" height="960" alt="" loading="lazy"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13L19 12z"/></svg></i></a><h3>He sneezed. She kept it.</h3><p>The story of the photo strip</p></li>
+        <li><a class="film" href="https://www.youtube.com/shorts/U4i8aEmWll8" data-yt="U4i8aEmWll8" aria-label="Play video: Big in public, tiny at home"><img src="/hometown/assets/film-couple.webp?v=62aa24f342" width="540" height="960" alt="" loading="lazy"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13L19 12z"/></svg></i></a><h3>Big in public, tiny at home</h3><p>A cartoon short</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="night" aria-labelledby="last">
+    <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <img class="dog" src="/hometown/assets/dog.webp?v=9dfab82955" width="360" height="525" alt="" loading="lazy">
+    <h2 id="last">One more table?</h2>
+    <p class="lead">It plays offline too, so take the cannon with you.</p>
+    <p class="buy"><a class="get" data-store="bottom" href="https://whyplanet.net/hs/?src=landing&amp;utm_medium=site&amp;utm_campaign=hs_landing&amp;utm_content=bottom">Get the game</a><span>iPhone and Android</span></p>
+    <p><a class="again" href="#stall">Play here again</a></p>
+  </section>
+</main>
+<footer>
+  <a href="https://whyplanet.net/hometown-legal/">Support</a><a href="https://whyplanet.net/hometown-legal/privacy.html">Privacy</a><a href="https://whyplanet.net/hometown-legal/terms.html">Terms</a><a href="mailto:hello@whyplanet.net">hello@whyplanet.net</a><a href="https://whyplanet.net/">WhyPlanet</a>
+</footer>
+</body>
+</html>
