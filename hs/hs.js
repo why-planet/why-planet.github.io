@@ -70,11 +70,11 @@ function hsTarget(ua, platform, maxTouch, search) {
 if (typeof document !== "undefined") (function () {
   var ko = window.HS_LANG ? window.HS_LANG === "ko" : /^ko/i.test((navigator.languages && navigator.languages[0]) || navigator.language || "");
   var T = ko ? {
-    name: "홈타운 스매시", going: "스토어로 이동하고 있어요…", choose: "스토어를 골라 주세요.",
+    name: "홈타운 스매시", going: "스토어로 이동하고 있어요…", tap: "스토어가 열리지 않으면 아래 버튼을 눌러 주세요.", choose: "스토어를 골라 주세요.",
     soon: "iPhone 버전은 곧 App Store에 나와요. 조금만 기다려 주세요!",
     play: "Google Play에서 받기", ios: "App Store에서 받기"
   } : {
-    name: "Hometown Smash", going: "Opening the store…", choose: "Choose your store.",
+    name: "Hometown Smash", going: "Opening the store…", tap: "Not opening? Tap the button below.", choose: "Choose your store.",
     soon: "The iPhone version is coming to the App Store soon. Thanks for waiting!",
     play: "Get it on Google Play", ios: "Download on the App Store"
   };
@@ -90,6 +90,12 @@ if (typeof document !== "undefined") (function () {
   }
   if (t.os === "android") $("ios").hidden = true;
   if (t.os === "ios") $("play").hidden = true;
-  if (t.go) { $("msg").textContent = T.going; location.replace(t.go); }
+  if (t.go) {
+    $("msg").textContent = T.going;
+    // Some in-app browsers (Instagram, Threads, X …) don't follow the automatic move. After 2 s point at the button, so the page
+    // never looks stuck. Set before the move, so it still runs if the move is ignored.
+    setTimeout(function () { $("msg").textContent = T.tap; }, 2000);
+    location.replace(t.go);
+  }
   else { $("msg").textContent = T.choose; }
 })();
