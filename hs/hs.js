@@ -8,8 +8,8 @@ var HS = {
   // App Store 공개 확인(대표님 12-05: "이제 애플도 배포 했으니", iTunes 조회 us·kr·jp·ca·au·br에 1.0.3).
   // 비우면 iPhone 방문자에게 "곧 App Store에 나와요"를 보여 주고 스토어로 보내지 않아요.
   iosUrl: "https://apps.apple.com/app/apple-store/id6817217849",
-  // App Store Connect 캠페인 링크 생성기의 pt(공급자 토큰, 계정마다 고정). 비어 있으면 ct 없이 보내요(측정 안 됨).
-  iosPt: "",
+  // App Store Connect 캠페인 링크 생성기의 pt(공급자 토큰, 계정마다 고정. 12-26 콘솔에서 확인). 비어 있으면 ct 없이 보내요(측정 안 됨).
+  iosPt: "128714704",
   defaults: { utm_source: "direct", utm_medium: "bio_link", utm_campaign: "hs_bio_2026q4", utm_content: "bio" }
 };
 
@@ -55,7 +55,8 @@ function hsPlayUrl(p) {
 function hsIosUrl(p) {
   if (!HS.iosUrl) return "";
   if (!HS.iosPt) return HS.iosUrl;
-  var ct = (p.utm_source + "_" + p.utm_content).slice(0, 40);
+  // 애플은 한 이름으로 다섯 계정 이상이 설치해야 숫자를 보여 줘요. 그래서 글마다 나누지 않고 채널 하나에 이름 하나(threads, youtube, x …), 30자까지.
+  var ct = p.utm_source.slice(0, 30);
   return HS.iosUrl + (HS.iosUrl.indexOf("?") < 0 ? "?" : "&") + "pt=" + encodeURIComponent(HS.iosPt) + "&ct=" + encodeURIComponent(ct) + "&mt=8";
 }
 function hsTarget(ua, platform, maxTouch, search) {
